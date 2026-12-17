@@ -1,0 +1,6 @@
+numpy
+matplotlib
+scikit-learn
+cma
+platypus-opt
+jupyter
